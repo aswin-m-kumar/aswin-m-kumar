@@ -1,9 +1,8 @@
 # Hi, I'm Aswin M Kumar
 
-**B.Tech EEE @ CET (Class of 2027 · CGPA: 8.21) · Applied AI, Full-Stack & Flutter · Power & Embedded Systems**
+**B.Tech EEE @ CET (Class of 2027 · CGPA: 8.06) · Applied AI, Full-Stack & Flutter · Power & Embedded Systems**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-aswin--m--kumar.github.io-00d4ff?style=flat-square&logo=googlechrome&logoColor=white)](https://aswin-m-kumar.github.io)
-[![GitHub](https://img.shields.io/badge/GitHub-aswin--m--kumar-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/aswin-m-kumar)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-aswinmkumar-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/aswinmkumar)
 [![Email](https://img.shields.io/badge/Email-aswin2k03.mk@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:aswin2k03.mk@gmail.com)
 [![Resume](https://img.shields.io/badge/Resume-Download-28a745?style=flat-square&logo=adobeacrobatreader&logoColor=white)](https://aswin-m-kumar.github.io/resume/Aswin_M_Kumar-Resume.pdf)
@@ -12,7 +11,7 @@
 
 ## About
 
-Final-year **Electrical & Electronics Engineering** undergraduate at **College of Engineering Trivandrum (CET)** (CGPA: **8.21**), graduating in 2027.
+Final-year **Electrical & Electronics Engineering** undergraduate at **College of Engineering Trivandrum (CET)** (CGPA: **8.06**), graduating in 2027.
 
 I build practical software and hardware systems across **Flutter**, **Python/FastAPI/React**, **LLM/AI workflows**, and **power & embedded systems**. Whether shipping mobile apps, automating placement and campus workflows, or simulating hybrid marine powertrains, I focus on clean architecture and working code.
 
