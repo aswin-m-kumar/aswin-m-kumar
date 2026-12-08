@@ -1,8 +1,9 @@
 # Hi, I'm Aswin M Kumar
 
-**EEE Student @ CET · IoT + Embedded Systems + ML · Graduating 2027**
+**B.Tech EEE @ CET (Class of 2027 · CGPA: 8.21) · Applied AI, Full-Stack & Flutter · Power & Embedded Systems**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-aswin--m--kumar.github.io-00d4ff?style=flat-square&logo=googlechrome&logoColor=white)](https://aswin-m-kumar.github.io)
+[![GitHub](https://img.shields.io/badge/GitHub-aswin--m--kumar-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/aswin-m-kumar)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-aswinmkumar-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/aswinmkumar)
 [![Email](https://img.shields.io/badge/Email-aswin2k03.mk@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:aswin2k03.mk@gmail.com)
 [![Resume](https://img.shields.io/badge/Resume-Download-28a745?style=flat-square&logo=adobeacrobatreader&logoColor=white)](https://aswin-m-kumar.github.io/resume/Aswin_M_Kumar-Resume.pdf)
@@ -11,57 +12,63 @@
 
 ## About
 
-4th-year Electrical & Electronics Engineering student at **College of Engineering Trivandrum** (CGPA: 8.21), graduating May 2027.
+Final-year **Electrical & Electronics Engineering** undergraduate at **College of Engineering Trivandrum (CET)** (CGPA: **8.21**), graduating in 2027.
 
-I build systems where **hardware meets intelligence** — working at the intersection of embedded systems, IoT, and applied machine learning. Passionate about creating innovative, real-world solutions that bridge circuit design, Python, C, and cross-platform development.
+I build practical software and hardware systems across **Flutter**, **Python/FastAPI/React**, **LLM/AI workflows**, and **power & embedded systems**. Whether shipping mobile apps, automating placement and campus workflows, or simulating hybrid marine powertrains, I focus on clean architecture and working code.
 
-| | |
+| Highlight | Details |
 |---|---|
-| 🏆 **Top 10 / 133 teams** | Satwa25 National Hackathon — built Trash Nada (AI + IoT waste system) in 36 hours |
-| 🔋 **Trophy & Certificate** | Allianz Risk Consulting Compass-360 Expo — LithiumSense BMS with **<500ms** emergency response |
-| ✈️ **3rd Place** | MeitY-funded Drone/UAS Bootcamp, NIT Calicut — glider flight competition |
-| 🏭 **Industry** | IoT Intern @ Keltron · Industrial Trainee @ Bosch Rexroth |
+| 📱 **Internships** | **Flutter Developer Intern @ Qurocare** (Care Plans feature, BLoC, Clean Architecture, Supabase) · **Flutter Intern @ PgBee** (7-screen student app UI) · **IoT Intern @ Keltron** |
+| 🏆 **Hackathons & Competitions** | **Top 10 / 133 teams** at Satwa National Hackathon (*Trash Nada*) · **Trophy & Certificate** at Allianz Risk Consulting Compass-360 Expo (*LithiumSense BMS*) · **3rd Place** at MeitY Drone/UAS Bootcamp, NIT Calicut |
+| 🔬 **Final-Year Project** | Hybrid Hydrogen PEM Fuel Cell–Supercapacitor Marine Propulsion System (MATLAB/Simulink & COMSOL Multiphysics under Prof. Sohan Placid John) |
+| ⚡ **Campus Leadership** | **Administrative Head**, CGPU Student Wing · **PR Coordinator**, Internship Cell CET & EEE Dept · **Treasurer**, SAE INDIA CET · Member, Delta Automations, ASME CET & EVolve Racing CET |
 
 ---
 
 ## Tech Stack
 
-**Embedded & IoT**
+**Mobile & Frontend**
 
-![ESP32](https://img.shields.io/badge/ESP32-black?style=flat-square&logo=espressif&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
-![KiCAD](https://img.shields.io/badge/KiCAD-314CB0?style=flat-square&logo=kicad&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/PCB_Design-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-**ML & Vision**
+**Backend, AI & Databases**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=black)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 
-**Simulation & Design**
+**Simulation, Embedded & Tools**
 
 ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white)
-![ANSYS](https://img.shields.io/badge/ANSYS-FFB71B?style=flat-square&logo=ansys&logoColor=black)
-![SolidWorks](https://img.shields.io/badge/SolidWorks-005386?style=flat-square&logo=dassaultsystemes&logoColor=white)
-
-**Development**
-
+![Simulink](https://img.shields.io/badge/Simulink-0076A8?style=flat-square&logo=mathworks&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=flat-square&logo=kicad&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white)
 
 ---
 
 ## Featured Projects
 
-| Project | What it does | Stack | Result |
+| Project | What It Does | Stack | Highlights |
 |---|---|---|---|
-| [Trash Nada](https://github.com/aswin-m-kumar/trash_nada) | AI-powered waste classification + real-time IoT monitoring for optimized sorting & disposal | Python · ML · ESP32 | 🏆 **Top 10 / 133 teams** at Satwa25 National Hackathon |
-| [Gesture Interface](https://github.com/aswin-m-kumar/Gesture-Controlled-Game) | Hands-free game control via computer vision and hand gestures | Python · OpenCV · Arduino | Real-time gesture detection (Tesla project prototype) |
-| [Solar PV MPPT](https://github.com/aswin-m-kumar/Solar_PV_MPPT_Simulation) | MPPT algorithm simulation comparing Perturb & Observe vs Incremental Conductance for maximum energy harvest | MATLAB · Simulink | Performance analysis of two industry-standard MPPT techniques |
-| [NOT_KTU](https://github.com/aswin-m-kumar/Not_KTU_Results) | Satirical university results portal with interactive UI and audio easter eggs | JS · Tone.js · Tailwind | Selected for TinkerHub Useless Projects 2.0 |
-
+| **[InternBuddyCET](https://github.com/aswin-m-kumar)** | Internship & opportunity matching platform with LLM-powered resume/JD analysis and semantic skill matching | React · Flask · PostgreSQL · LLM APIs | 52+ users and 60+ processed JDs/resumes at launch; active skill-matching & Flutter expansion |
+| **[InternAgent](https://github.com/aswin-m-kumar)** | Automated internship announcement and PR workflow assistant parsing job descriptions and tailoring resumes | Python · Flask · Web Scraping · LLM | Streamlines repetitive internship outreach and resume tailoring workflows |
+| **[Pocket Lens](https://github.com/aswin-m-kumar)** | Offline-first personal expense tracker with charts and local persistence; expanding with AI spending insights | Flutter · Riverpod · Isar · fl_chart | Shipped offline mobile tracker with zero cloud dependency |
+| **[Nucleus](https://github.com/aswin-m-kumar)** | Full-stack quarterly goal-setting and progress tracking portal built in a 48-hour hackathon sprint | React · TypeScript · FastAPI · Supabase | Built for AtomQuest 1.0 (Atomberg Technologies) |
+| **[Trash Nada](https://github.com/aswin-m-kumar/trash_nada)** | AI-assisted waste classification and smart monitoring system for cleaner sorting and disposal | Python · ML · Embedded/IoT | **Top 10 / 133 teams** at Satwa National Hackathon |
+| **[MessLedger](https://github.com/aswin-m-kumar)** | Hostel mess-cut streak and billing tracker with WhatsApp Click-to-Chat reminders | Web · JavaScript · GitHub Pages | Live utility solving manual hostel mess-cut tracking |
 
 ---
+
+## Currently Working On
+
+* **Hybrid Hydrogen PEM Fuel Cell–Supercapacitor Marine Propulsion** — Modeling and control simulation in MATLAB/Simulink and COMSOL Multiphysics, progressing from inverter/PMSM stages toward multi-level inversion and field-oriented control.
+* **AI & Full-Stack Tooling** — Adding embedding-based skill matching to **InternBuddyCET**, building an AI spending analysis layer for **Pocket Lens**, and refining my portfolio at [`aswin-m-kumar.github.io`](https://aswin-m-kumar.github.io).
